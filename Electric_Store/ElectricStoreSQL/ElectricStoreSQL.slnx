@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Default" />
+    <Platform Name="Default" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="seed_data.sql" />
+    <File Path="SQL.sql" />
+    <File Path="test_trig_prod.sql" />
+    <File Path="triggers_procedures.sql" />
+  </Folder>
+</Solution>

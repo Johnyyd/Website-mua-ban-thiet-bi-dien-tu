@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\LUUDULIEU\\CODE\\LTWeb\\Electric_Store\\ElectricStoreSQL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|C:\\LUUDULIEU\\CODE\\LTWeb\\Electric_Store\\ElectricStoreSQL\\seed_data.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "RelativeMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|solutionrelative:seed_data.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|C:\\LUUDULIEU\\CODE\\LTWeb\\Electric_Store\\ElectricStoreSQL\\triggers_procedures.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "RelativeMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|solutionrelative:triggers_procedures.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|C:\\LUUDULIEU\\CODE\\LTWeb\\Electric_Store\\ElectricStoreSQL\\SQL.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "RelativeMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|solutionrelative:SQL.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|C:\\LUUDULIEU\\CODE\\LTWeb\\Electric_Store\\ElectricStoreSQL\\test_trig_prod.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "RelativeMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|solutionrelative:test_trig_prod.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "seed_data.sql - (localdb)\\MSSQLLocalDB.ElectricStore (TRINGUYEN\\trinm (64))",
+              "DocumentMoniker": "C:\\LUUDULIEU\\CODE\\LTWeb\\Electric_Store\\ElectricStoreSQL\\seed_data.sql",
+              "RelativeDocumentMoniker": "seed_data.sql",
+              "ToolTip": "C:\\LUUDULIEU\\CODE\\LTWeb\\Electric_Store\\ElectricStoreSQL\\seed_data.sql - (localdb)\\MSSQLLocalDB.ElectricStore (TRINGUYEN\\trinm (64))",
+              "RelativeToolTip": "seed_data.sql - (localdb)\\MSSQLLocalDB.ElectricStore (TRINGUYEN\\trinm (64))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-15T12:17:22.562Z",
+              "EditorCaption": " - (localdb)\\MSSQLLocalDB.ElectricStore (TRINGUYEN\\trinm (64))"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "test_trig_prod.sql",
+              "DocumentMoniker": "C:\\LUUDULIEU\\CODE\\LTWeb\\Electric_Store\\ElectricStoreSQL\\test_trig_prod.sql",
+              "RelativeDocumentMoniker": "test_trig_prod.sql",
+              "ToolTip": "C:\\LUUDULIEU\\CODE\\LTWeb\\Electric_Store\\ElectricStoreSQL\\test_trig_prod.sql",
+              "RelativeToolTip": "test_trig_prod.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-15T12:17:14.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "triggers_procedures.sql - (localdb)\\MSSQLLocalDB.ElectricStore (TRINGUYEN\\trinm (63))",
+              "DocumentMoniker": "C:\\LUUDULIEU\\CODE\\LTWeb\\Electric_Store\\ElectricStoreSQL\\triggers_procedures.sql",
+              "RelativeDocumentMoniker": "triggers_procedures.sql",
+              "ToolTip": "C:\\LUUDULIEU\\CODE\\LTWeb\\Electric_Store\\ElectricStoreSQL\\triggers_procedures.sql - (localdb)\\MSSQLLocalDB.ElectricStore (TRINGUYEN\\trinm (63))",
+              "RelativeToolTip": "triggers_procedures.sql - (localdb)\\MSSQLLocalDB.ElectricStore (TRINGUYEN\\trinm (63))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-15T12:16:51.696Z",
+              "EditorCaption": " - (localdb)\\MSSQLLocalDB.ElectricStore (TRINGUYEN\\trinm (63))"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SQL.sql - (localdb)\\MSSQLLocalDB.ElectricStore (TRINGUYEN\\trinm (68))",
+              "DocumentMoniker": "C:\\LUUDULIEU\\CODE\\LTWeb\\Electric_Store\\ElectricStoreSQL\\SQL.sql",
+              "RelativeDocumentMoniker": "SQL.sql",
+              "ToolTip": "C:\\LUUDULIEU\\CODE\\LTWeb\\Electric_Store\\ElectricStoreSQL\\SQL.sql - (localdb)\\MSSQLLocalDB.ElectricStore (TRINGUYEN\\trinm (68))",
+              "RelativeToolTip": "SQL.sql - (localdb)\\MSSQLLocalDB.ElectricStore (TRINGUYEN\\trinm (68))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-15T12:16:27.957Z",
+              "EditorCaption": " - (localdb)\\MSSQLLocalDB.ElectricStore (TRINGUYEN\\trinm (68))"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
